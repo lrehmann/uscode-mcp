@@ -1,5 +1,7 @@
 # US Code MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-lrehmann-uscode-mcp-659138e0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-lrehmann-uscode-mcp-659138e0)
+
 Free, read-only access to the United States Code at [uscode.ecfr.io](https://uscode.ecfr.io), with legal and inline citations that include the site link. Search statutory text, read complete sections in bounded pages, and list titles.
 
 ## Hosted connection
